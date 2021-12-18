@@ -11,4 +11,4 @@
      * [UML Diagrams](https://github.com/ramazankilimci/grammar-checker/wiki/UML-Diagrams)
 * 🧾[Project Plan](https://github.com/ramazankilimci/grammar-checker/wiki)
 * Deployment
-    * [Local Deployment](https://github.com/ramazankilimci/grammar-checker/wiki)
+    * [Local Deployment](https://github.com/ramazankilimci/grammar-checker/wiki/Local-Deployment)
