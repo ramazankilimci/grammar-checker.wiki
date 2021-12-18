@@ -6,7 +6,7 @@
  * Requirements Elicitation
      * [Software Requirements](https://github.com/ramazankilimci/grammar-checker/wiki)
  * Requirements Validation
-     * [Scenarios](https://github.com/ramazankilimci/grammar-checker/wiki)
+     * [Scenarios](https://github.com/ramazankilimci/grammar-checker/wiki/Scenarios)
      * [Mockups](https://github.com/ramazankilimci/grammar-checker/wiki)  
      * [UML Diagrams](https://github.com/ramazankilimci/grammar-checker/wiki/UML-Diagrams)
 * 🧾[Project Plan](https://github.com/ramazankilimci/grammar-checker/wiki)
