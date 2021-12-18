@@ -43,33 +43,21 @@ On this page, you can find the details of each work on a weekly basis.
 
 ### Week 5
 
-| Week |Task     | Duration | Type of work |  Assignee | 
+| No  |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| `5` | Local deployment | 40 min. | Worked on docker problem w/ Ahmet  | Ramazan Kilimci |
-| `5` | User Activity | 120 min. | Worked on user activity architecture | Ramazan Kilimci |
-| `5` | Key Vault implementation | 80 min. | Worked on key vault implementation for env variables | Ramazan Kilimci |
-| `5` | Django Setup | 50 min. | Django setup w/Umut | Alper Pazarlioglu & Umut Yılmaz|
-| `5` | Python and Django workshop | 150 min. | Python and Django basics learned | Ahmet Helvaci|
-| `5` | Docker error on windows | 120 min. | Docker stop working so I installed again| Ahmet Helvaci|
-| `5` | Search user page frontend implementation | 300 min. | Search user page fe implemented| Ahmet Helvaci|
-| `5` | Learning Django | 90 min. | Learned about Django web framework| Umut Yılmaz|
-| `5` | Django Setup | 50 min. | Django setup w/Alper| Umut Yılmaz|
-| Total|| 850 min. |
+| `1` | CI/CD Pipeline configuration | 85 min. | Configured pipelines for CI/CD  | Ramazan Kilimci |
+| `2` | Spell check implementation | 210 min. | Worked on backend implementation  | Ramazan Kilimci |
+| `3` | Research on BeRT | 90 | Models related BeRT researched | Ramazan Kilimci |
+| Total|| 385 min. |
 
 ### Week 6
 
-| Week |Task     | Duration | Type of work |  Assignee | 
+| No  |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| `6` | Search feature update | 205 min. | Search feature implementation update  | Ramazan Kilimci |
-| `6` | PostgreSQL local deployment problem | 90 min. | Worked on local deployment problem w/ Selin | Ramazan Kilimci |
-| `6` | Date search scenario discussion | 40 min. | Worked on date search scenario and Git PR w/ Selin | Ramazan Kilimci |
-| `6` | Search feature update | 50 min. | Search feature PR testing and local database population | Alper Pazarlioglu |
-| `6` | Django Troubleshoot | 30 min. | Django/docker troubleshoot w/Umut | Alper Pazarlioglu & Umut Yılmaz|
-| `6` | Search user page backend implementation | 240 min. | Search user page be implemented| Ahmet Helvaci|
-| `6` | User profile page fe initialized | 120 min. | User profile page implementation started| Ahmet Helvaci|
-| `6` | Further research on frontend implementation  | 45 min. | Features to be used on Article Tagging Page searched |Umut Yılmaz|
-| `6` | Article Tagging Page frontend implementation | 180 min. | Tagging feature implementation update | Umut Yılmaz|
-| Total|| 1000 min. |
+| `1` | Spell check implementation update | 100 min. | Optimized view function  | Ramazan Kilimci |
+| `2` | Git merge problem | 60 min. | Worked on conflict(Learned fetch vs. pull) | Ramazan Kilimci |
+| `3` | User activity implementation research | 320 min. | Researched several implementations for Activity Streams | Ramazan Kilimci |
+| Total|| 480 min. |
 
 
 ### Week 7
