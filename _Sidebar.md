@@ -4,7 +4,7 @@
      * [Research: ML Models](https://github.com/ramazankilimci/grammar-checker/wiki)
      * [Research: Bing API](https://github.com/ramazankilimci/grammar-checker/wiki)
  * Requirements Elicitation
-     * [Software Requirements](https://github.com/ramazankilimci/grammar-checker/wiki)
+     * [Software Requirements](https://github.com/ramazankilimci/grammar-checker/wiki/Software-Requirements)
  * Requirements Validation
      * [Scenarios](https://github.com/ramazankilimci/grammar-checker/wiki/Scenarios)
      * [Mockups](https://github.com/ramazankilimci/grammar-checker/wiki/Mockups)  
