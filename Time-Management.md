@@ -39,7 +39,7 @@ On this page, you can find the details of each work on a weekly basis.
 | `3` | Dockerize application | 90 min. | Created pipelines for CI/CD  | Ramazan Kilimci |
 | `4` | CI/CD Pipeline | 60 min. | Created pipelines for CI/CD  | Ramazan Kilimci |
 | `4` | Project plan update | 20 min. | Updated milestones  | Ramazan Kilimci |
-| Total| 440 min. |
+| Total|| 440 min. |
 
 ### Week 5
 
@@ -62,22 +62,26 @@ On this page, you can find the details of each work on a weekly basis.
 
 ### Week 7
 
-| Week |Task     | Duration | Type of work |  Assignee | 
+| No |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| `7` | Fixing local error | 180 min. | Fixing local error for Pycharm ide  | Ahmet Helvaci |
-| `7` | Front end implementation | 220 min. | Making UI better for user search and profile page | Ahmet Helvaci |
-| `7` | Article Tagging Page backend implementation | 150 min. | Implementation of annotation feature by highlighting  | Umut Yılmaz |
-| `7` | Article Tagging Page frontend implementation | 120 min. | Preparing responsive UI for article detail page suitable to annotation  | Umut Yılmaz |
-| `7` | Solving local deployment problems | 40 min. | Local errors fixed | Umut Yılmaz |
-| `7` | Following articles feature | 240 min. | Backend implementation for following articles feature  | Alper Pazarlioglu |
-| `7` | Following articles feature | 40 min. | Favorite article URL error troubleshoot | Alper & Ramazan |
-| Total| 990 min. |
+| `1` | Spell check frontend implementation | 200 min. |   | Ramazan Kilimci |
+| `2` | Activity streams backend implementation | 310 min. |   | Ramazan Kilimci |
+| `3` | Django Rest Framework implementation research | 80 min. | Implementation methods researched | Ramazan Kilimci |
+| Total|| 590 min. |
 
 ### Week 8
 
 | Week |Task     | Duration | Type of work |  Assignee | 
 | --- | --- | --- | --- |--- |
-| `8` | Following articles feature | 100 min. | Favouriting and unfavoriting articles to the database  | Alper Pazarlioglu |
-| `8` | Following articles feature | 40 min. | Diffentiating tag and favorite post methods in details view | Alper  |
-| `8` | Tag feature | 20 min. | Troubleshooting differentiation of post methods in details view | Alper & Ramazan & Umut |
-| Total| min. |
+| `1` | Activity streams backend implementation update | 100 min. |   | Ramazan Kilimci |
+| `2` | Django Rest Framework implementation research | 60 min. |  Continued to read documentation | Ramazan Kilimci |
+| `3` | Azure credit problem | 120 min. |  Removed app to another subscription | Ramazan Kilimci |
+| `4` | Activity streams frontend implementation | 140 min. |  Started implementing frontend | Ramazan Kilimci |
+| Total|| 420 min. |
+
+### Week 9
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `1` | Convert Activity streams into JSONLD | 85 min. | Re-read the W3C standard  | Ramazan Kilimci |
+| Total|| 85 min. |
