@@ -4,5 +4,5 @@
 ***
 
 ### Mockups  
-#### [Mockup 1: Following Users](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Mockup-1:-Following-Users)
-#### [Mockup 2: Tagging Articles With Highlighting](https://github.com/Swe574-Group4/Swe574-Group4/wiki/Mockup-2:-Tagging-Articles-With-Highlighting)
+#### [Mockup 1: Spelling Sentence](https://github.com/ramazankilimci/grammar-checker/wiki/Mockup-1:-Spelling-Sentence)
+#### [Mockup 2: Spelling History](https://github.com/ramazankilimci/grammar-checker/wiki/Mockup-2:-Spelling-History)
