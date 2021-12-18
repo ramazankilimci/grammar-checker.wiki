@@ -1,7 +1,7 @@
  * 🏠[Home](https://github.com/ramazankilimci/grammar-checker/wiki)
  * ⌚[Time Management](https://github.com/ramazankilimci/grammar-checker/wiki/Time-Management)
  * 🔍[Setup and Research](https://github.com/ramazankilimci/grammar-checker/wiki) 
-     * [Research: ML Models](https://github.com/ramazankilimci/grammar-checker/wiki)
+     * [Research: ML Models](https://github.com/ramazankilimci/grammar-checker/wiki/Research:-ML-Models)
      * [Research: Bing API](https://github.com/ramazankilimci/grammar-checker/wiki/Research:-Bing-API)
  * Requirements Elicitation
      * [Software Requirements](https://github.com/ramazankilimci/grammar-checker/wiki/Software-Requirements)
