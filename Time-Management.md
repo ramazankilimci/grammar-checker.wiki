@@ -85,3 +85,12 @@ On this page, you can find the details of each work on a weekly basis. I'm using
 | --- | --- | --- | --- |--- |
 | `1` | Convert Activity streams into JSONLD | 85 min. | Re-read the W3C standard  | Ramazan Kilimci |
 | Total|| 85 min. |
+
+### Week 11
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `1` | Django Auth system reading | 90 min. | Re-read and remembered the authentication system | Ramazan Kilimci |
+| `2` | Authentication implementation | 150 min. | Login and Registration implemented | Ramazan Kilimci |
+| `3` | Reading about Django tag and filters | 75 min. | Custom tag and filters researched | Ramazan Kilimci |
+| Total|| 315 min. |
