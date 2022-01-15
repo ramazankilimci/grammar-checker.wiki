@@ -10,6 +10,7 @@
 | 5 | User shall be able to check spelling using the spell check bar.|
 | 6 | User shall be able to check single sentence. |
 | 7 | User shall be able to check multiple sentences. |
+| 8 | User shall be able to see corrected word as highlighted.|
 |    | **API Check Spell** |
 | 8 | The system shall have spell check API. |
 | 9 | User shall be able to check spelling using the API. |
