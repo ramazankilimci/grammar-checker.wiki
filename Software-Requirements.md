@@ -20,7 +20,8 @@
 | 14 | User shall be able to get specific spelling via API. |
 | 15 | User shall be able to delete previous spelling via API. |
 |    | **User Activity** |
-| 13 | User shall be able to see previous spellings on the UI. |
-| 14| User shall be able to delete previous spellings on the UI.|
+| 16 | User shall be able to see previous spellings on the UI. |
+| 17 | User shall be able to delete previous spellings on the UI.|
+| 18 |User shall be able to see most common mistakes on the UI.|
 
   
