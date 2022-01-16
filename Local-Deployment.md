@@ -1,8 +1,13 @@
 ## Local Deployment
 
 ### Pre-requisites
-- Install Docker on your local machine.
+- Install Docker on your local machine. Below guide provides details for Ubuntu or any Linux system.    
+[https://docs.docker.com/engine/install/ubuntu/ ](https://docs.docker.com/engine/install/ubuntu/ )
+
 - Clone the project repository.
+```
+git clone https://github.com/ramazankilimci/grammar-checker.git
+```
 
 ### Installation
 - Go to the root directory where docker-compose.yaml file exists.
