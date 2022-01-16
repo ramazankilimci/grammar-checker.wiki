@@ -86,6 +86,9 @@ On this page, you can find the details of each work on a weekly basis. I'm using
 | `1` | Convert Activity streams into JSONLD | 85 min. | Re-read the W3C standard  | Ramazan Kilimci |
 | Total|| 85 min. |
 
+### Week 10
+I was sick this week. So I couldn't realize any task.
+
 ### Week 11
 
 | Week |Task     | Duration | Type of work |  Assignee | 
@@ -93,4 +96,24 @@ On this page, you can find the details of each work on a weekly basis. I'm using
 | `1` | Django Auth system reading | 90 min. | Re-read and remembered the authentication system | Ramazan Kilimci |
 | `2` | Authentication implementation | 150 min. | Login and Registration implemented | Ramazan Kilimci |
 | `3` | Reading about Django tag and filters | 75 min. | Custom tag and filters researched | Ramazan Kilimci |
-| Total|| 315 min. |
+| `4` | Django API implementation | 50 min. | Updated implementation to use function views | Ramazan Kilimci |
+| Total|| 365 min. |
+
+### Week 12
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `1` | Implementation of highlighting | 90 min. | Implemented highlighting for spelled texts | Ramazan Kilimci |
+| `2` | Updates on spellings history page | 120 min. | Delete method added | Ramazan Kilimci |
+| `3` | Mistakes page implemented | 90 min. | Most common mistakes added | Ramazan Kilimci |
+| `4` | Added missing unit tests | 70 min. |  | Ramazan Kilimci |
+| Total|| 370 min. |
+
+### Week 13
+
+| Week |Task     | Duration | Type of work |  Assignee | 
+| --- | --- | --- | --- |--- |
+| `1` | Prepare documentation | 270 min. | Product documentation finalized | Ramazan Kilimci |
+| `2` | Anonymous user bug | 60 min. | Index page for anonymous user solved | Ramazan Kilimci |
+| `3` | Wiki updates | 90 min. | Wiki page final editing done | Ramazan Kilimci |
+| Total|| 460 min. |
