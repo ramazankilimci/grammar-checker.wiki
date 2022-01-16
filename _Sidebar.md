@@ -13,3 +13,4 @@
 * 🧾[Project Plan](https://github.com/ramazankilimci/grammar-checker/wiki/Project-Plan)
 * Deployment
     * [Local Deployment](https://github.com/ramazankilimci/grammar-checker/wiki/Local-Deployment)
+    * [API Usage](https://github.com/ramazankilimci/grammar-checker/wiki/API-Usage)
